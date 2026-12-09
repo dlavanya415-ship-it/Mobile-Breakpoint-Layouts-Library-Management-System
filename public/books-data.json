@@ -1,0 +1,112 @@
+[
+  {
+    "id": "bk-001",
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "genre": "Design",
+    "year": 1988,
+    "totalCopies": 5,
+    "availableCopies": 3,
+    "callNumber": "TS 171.4 .N67",
+    "summary": "Foundational inquiry into affordances, signifiers, and human-centered industrial design."
+  },
+  {
+    "id": "bk-002",
+    "title": "A Pattern Language",
+    "author": "Christopher Alexander",
+    "genre": "Architecture",
+    "year": 1977,
+    "totalCopies": 4,
+    "availableCopies": 2,
+    "callNumber": "NA 2542 .A44",
+    "summary": "253 interconnected spatial patterns spanning towns, courtyards, and rooms."
+  },
+  {
+    "id": "bk-003",
+    "title": "Structure and Interpretation of Computer Programs",
+    "author": "Harold Abelson & Gerald Jay Sussman",
+    "genre": "Computer Science",
+    "year": 1985,
+    "totalCopies": 6,
+    "availableCopies": 4,
+    "callNumber": "QA 76.6 .A25",
+    "summary": "Classic treatise on abstraction, metalinguistic design, and computational processes."
+  },
+  {
+    "id": "bk-004",
+    "title": "The Elements of Typographic Style",
+    "author": "Robert Bringhurst",
+    "genre": "Design",
+    "year": 1992,
+    "totalCopies": 3,
+    "availableCopies": 1,
+    "callNumber": "Z 246 .B74",
+    "summary": "Authoritative monograph on rhythm, proportion, harmony, and page architecture."
+  },
+  {
+    "id": "bk-005",
+    "title": "Invisible Cities",
+    "author": "Italo Calvino",
+    "genre": "Literature",
+    "year": 1972,
+    "totalCopies": 4,
+    "availableCopies": 4,
+    "callNumber": "PQ 4809 .A45",
+    "summary": "Poetic dialogues between Marco Polo and Kublai Khan imagining fifty-five mythic cities."
+  },
+  {
+    "id": "bk-006",
+    "title": "Thinking in Systems",
+    "author": "Donella H. Meadows",
+    "genre": "Science",
+    "year": 2008,
+    "totalCopies": 5,
+    "availableCopies": 2,
+    "callNumber": "Q 295 .M43",
+    "summary": "Clear primer on feedback loops, stocks, flows, and leverage points in complex systems."
+  },
+  {
+    "id": "bk-007",
+    "title": "Ways of Seeing",
+    "author": "John Berger",
+    "genre": "History",
+    "year": 1972,
+    "totalCopies": 3,
+    "availableCopies": 0,
+    "callNumber": "N 7430.5 .B47",
+    "summary": "Critical examination of visual culture, oil painting, and photographic reproduction."
+  },
+  {
+    "id": "bk-008",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "genre": "Computer Science",
+    "year": 2017,
+    "totalCopies": 5,
+    "availableCopies": 3,
+    "callNumber": "QA 76.9 .D32",
+    "summary": "Rigorous survey of reliability, scalability, replication, and consensus in distributed systems."
+  },
+  {
+    "id": "bk-009",
+    "title": "Towards a New Architecture",
+    "author": "Le Corbusier",
+    "genre": "Architecture",
+    "year": 1923,
+    "totalCopies": 2,
+    "availableCopies": 1,
+    "callNumber": "NA 2520 .J4",
+    "summary": "Manifesto exploring structural honesty, proportion, and modern civic form."
+  },
+  {
+    "id": "bk-010",
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "genre": "Philosophy",
+    "year": 1675,
+    "totalCopies": 4,
+    "availableCopies": 3,
+    "callNumber": "B 580 .E5",
+    "summary": "Private philosophical notebooks on Stoic resilience, duty, and reflective clarity."
+  }
+]

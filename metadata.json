@@ -1,0 +1,6 @@
+{
+  "name": "Athenaeum Library System",
+  "description": "Mobile-first modular vanilla JavaScript library management system with externalized environment configuration, touch-safe hover adaptations, config-driven validation, and non-crashing diagnostic error logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
